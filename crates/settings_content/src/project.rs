@@ -98,6 +98,7 @@ crate::fallible_options::flattened_deserialize!(ProjectSettingsContent {
     sections: { all_languages, worktree },
     options: {
         terminal, context_server_timeout, load_direnv, git_hosting_providers, disable_ai,
+        title_bar, status_bar,
     },
     defaults: { lsp, dap, context_servers },
 });
